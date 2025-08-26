@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    flex-wrap: wrap;
+}
+.calc-body{
+    width: 25%;
+    background-color: black;
+    height: auto;
+    border-radius: 20px;
+    color: white;
+    padding: 30px;
+}
+.screen{
+    padding: 20px;
+    /* border: 1px solid red; */
+    font-size: 30px;
+    text-align: right;
+}
+.button{
+    width: 100%;
+    height: auto;
+}
+.row{
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.row input{
+    padding: 20px 30px;
+    width: fit-content;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    background-color: rgb(89, 85, 85);
+    color: white;
+}
+.row .orange{
+    background-color: orange;
+    color: white;
+}
+.row .zero{
+    padding: 15px 70px;
+    border-radius: 40px;
+
+}
+.row .double{
+    padding: 20px ;
+}
+.row .first{
+    background-color: rgb(187, 182, 182);
+    color: black;
+}
+.pre-loader{
+    width: 100%;
+    position: absolute;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input{
+    width: 100%;
+    padding: 20px;
+}
+@media only screen and (max-width:600px) {
+    .calc-body{
+    width: 100%;
+    
+}
+}
